@@ -1,0 +1,725 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Beowulf IDE - Professional HIPAA-compliant Python IDE for biostatistics and data analytics with native Claude AI integration.">
+    <meta name="keywords" content="biostatistics, data analytics, Python IDE, HIPAA compliant, Claude AI, healthcare analytics">
+    <title>Beowulf IDE - HIPAA-Compliant Data Analytics for Healthcare</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="/" class="nav-logo">
+                <svg class="logo-icon" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <rect width="40" height="40" rx="8" fill="url(#logo-gradient)"/>
+                    <path d="M12 28V12h8c2.2 0 4 .6 5.4 1.8 1.4 1.2 2.1 2.8 2.1 4.7 0 1.2-.3 2.2-.9 3.1-.6.9-1.4 1.6-2.4 2.1 1.2.4 2.2 1.1 2.9 2.1.7 1 1.1 2.2 1.1 3.5 0 2.1-.7 3.8-2.2 5-1.5 1.2-3.5 1.8-6 1.8H12zm4.5-9.5h3.8c1.1 0 2-.3 2.6-.8.6-.5.9-1.3.9-2.2 0-1-.3-1.7-.9-2.2-.6-.5-1.5-.8-2.6-.8h-3.8v6zm0 6v6.5h4.2c1.2 0 2.2-.3 2.8-.9.7-.6 1-1.4 1-2.4 0-1-.3-1.8-1-2.4-.6-.6-1.6-.9-2.8-.9h-4.2z" fill="white"/>
+                    <defs>
+                        <linearGradient id="logo-gradient" x1="0" y1="0" x2="40" y2="40" gradientUnits="userSpaceOnUse">
+                            <stop stop-color="#6366f1"/>
+                            <stop offset="1" stop-color="#8b5cf6"/>
+                        </linearGradient>
+                    </defs>
+                </svg>
+                <span>Beowulf</span>
+            </a>
+            <div class="nav-links">
+                <a href="#features">Features</a>
+                <a href="#pricing">Pricing</a>
+                <a href="#testimonials">Testimonials</a>
+                <a href="pages/docs.html">Documentation</a>
+                <a href="pages/support.html">Support</a>
+            </div>
+            <div class="nav-cta">
+                <a href="#pricing" class="btn btn-outline">Sign In</a>
+                <a href="#pricing" class="btn btn-primary">Start Free Trial</a>
+            </div>
+            <button class="mobile-menu-btn" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-bg">
+            <div class="hero-gradient"></div>
+            <div class="hero-grid"></div>
+        </div>
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <span class="badge-icon">🔒</span>
+                    <span>HIPAA Compliant</span>
+                </div>
+                <h1>Data Analytics for <span class="gradient-text">Healthcare Professionals</span></h1>
+                <p class="hero-subtitle">
+                    The only Python IDE designed specifically for biostatistics and healthcare data analysis.
+                    Built-in AI assistance that never sees your patient data.
+                </p>
+                <div class="hero-cta">
+                    <a href="#pricing" class="btn btn-primary btn-lg">
+                        Start 7-Day Free Trial
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                            <path d="M4 10h12m0 0l-4-4m4 4l-4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </a>
+                    <a href="#demo" class="btn btn-ghost btn-lg">
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                            <circle cx="10" cy="10" r="9" stroke="currentColor" stroke-width="2"/>
+                            <path d="M8 7l5 3-5 3V7z" fill="currentColor"/>
+                        </svg>
+                        Watch Demo
+                    </a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <span class="stat-value">10,000+</span>
+                        <span class="stat-label">Healthcare Analysts</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat">
+                        <span class="stat-value">500+</span>
+                        <span class="stat-label">Research Institutions</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat">
+                        <span class="stat-value">100%</span>
+                        <span class="stat-label">HIPAA Compliant</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="app-window">
+                    <div class="window-header">
+                        <div class="window-dots">
+                            <span class="dot red"></span>
+                            <span class="dot yellow"></span>
+                            <span class="dot green"></span>
+                        </div>
+                        <span class="window-title">Beowulf IDE - patient_outcomes.py</span>
+                    </div>
+                    <div class="window-content">
+                        <div class="code-editor">
+                            <div class="line-numbers">
+                                <span>1</span><span>2</span><span>3</span><span>4</span><span>5</span>
+                                <span>6</span><span>7</span><span>8</span><span>9</span><span>10</span>
+                                <span>11</span><span>12</span><span>13</span>
+                            </div>
+                            <pre class="code"><span class="keyword">import</span> pandas <span class="keyword">as</span> pd
+<span class="keyword">import</span> statsmodels.api <span class="keyword">as</span> sm
+
+<span class="comment"># Load de-identified patient data</span>
+df = pd.read_csv(<span class="string">'outcomes.csv'</span>)
+
+<span class="comment"># Perform logistic regression</span>
+X = df[[<span class="string">'age'</span>, <span class="string">'treatment_days'</span>, <span class="string">'score'</span>]]
+y = df[<span class="string">'recovery'</span>]
+
+model = sm.Logit(y, sm.add_constant(X))
+results = model.fit()
+<span class="builtin">print</span>(results.summary())</pre>
+                        </div>
+                        <div class="ai-panel">
+                            <div class="ai-header">
+                                <span class="ai-icon">🤖</span>
+                                <span>Claude Assistant</span>
+                                <span class="hipaa-badge">🔒 HIPAA</span>
+                            </div>
+                            <div class="ai-message">
+                                <p>I can see you're analyzing patient outcomes. Your logistic regression model looks good! A few suggestions:</p>
+                                <ul>
+                                    <li>Consider adding interaction terms</li>
+                                    <li>Check for multicollinearity with VIF</li>
+                                    <li>Run a Hosmer-Lemeshow test</li>
+                                </ul>
+                                <p class="ai-note">Note: I only see your code and column names - never actual patient data.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trusted By -->
+    <section class="trusted-by">
+        <div class="container">
+            <p class="trusted-label">Trusted by leading healthcare and research organizations</p>
+            <div class="logo-grid">
+                <div class="org-logo">Mayo Clinic</div>
+                <div class="org-logo">Johns Hopkins</div>
+                <div class="org-logo">Cleveland Clinic</div>
+                <div class="org-logo">Kaiser Permanente</div>
+                <div class="org-logo">CDC</div>
+                <div class="org-logo">NIH</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Features</span>
+                <h2>Everything you need for <span class="gradient-text">healthcare analytics</span></h2>
+                <p>Purpose-built tools for biostatisticians, clinical researchers, and healthcare data analysts.</p>
+            </div>
+
+            <div class="features-grid">
+                <div class="feature-card featured">
+                    <div class="feature-icon hipaa">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                            <path d="M9 12l2 2 4-4"/>
+                        </svg>
+                    </div>
+                    <h3>HIPAA-Compliant AI</h3>
+                    <p>Our Claude AI integration automatically scrubs PHI before any data leaves your machine. Get AI-powered coding assistance without compromising patient privacy.</p>
+                    <ul class="feature-list">
+                        <li>Automatic PHI detection & redaction</li>
+                        <li>Local data processing only</li>
+                        <li>Audit logging for compliance</li>
+                        <li>SOC 2 Type II certified</li>
+                    </ul>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon analytics">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M18 20V10M12 20V4M6 20v-6"/>
+                        </svg>
+                    </div>
+                    <h3>Statistical Analysis</h3>
+                    <p>Built-in support for scipy, statsmodels, and specialized biostatistics packages. Run clinical trials analysis, survival curves, and more.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon viz">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="3" y="3" width="18" height="18" rx="2"/>
+                            <path d="M3 9h18M9 21V9"/>
+                        </svg>
+                    </div>
+                    <h3>Data Visualization</h3>
+                    <p>Create publication-ready figures with matplotlib, seaborn, and interactive plotly charts. Export directly to journal specifications.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon import">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4M17 8l-5-5-5 5M12 3v12"/>
+                        </svg>
+                    </div>
+                    <h3>Data Import Wizard</h3>
+                    <p>Import from CSV, Excel, SQL databases, REDCap, and EHR exports. Automatic data type detection and validation.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon docs">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/>
+                            <path d="M14 2v6h6M16 13H8M16 17H8M10 9H8"/>
+                        </svg>
+                    </div>
+                    <h3>Report Generation</h3>
+                    <p>Generate PowerPoint presentations, Word documents, and PDF reports directly from your analysis. Perfect for stakeholder presentations.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon gpu">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="4" y="4" width="16" height="16" rx="2"/>
+                            <rect x="9" y="9" width="6" height="6"/>
+                            <path d="M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 14h3M1 9h3M1 14h3"/>
+                        </svg>
+                    </div>
+                    <h3>GPU Acceleration</h3>
+                    <p>Native CUDA support for large dataset processing. Monitor GPU usage in real-time with the built-in dashboard.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section id="demo" class="how-it-works">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">How It Works</span>
+                <h2>AI assistance without <span class="gradient-text">data exposure</span></h2>
+                <p>See how Beowulf keeps your data safe while providing powerful AI assistance.</p>
+            </div>
+
+            <div class="workflow">
+                <div class="workflow-step">
+                    <div class="step-number">1</div>
+                    <div class="step-content">
+                        <h3>Write Your Analysis Code</h3>
+                        <p>Use our full-featured Python editor with autocomplete, syntax highlighting, and integrated debugging.</p>
+                    </div>
+                    <div class="step-visual">
+                        <div class="code-snippet">
+                            <code>df = pd.read_csv('patients.csv')</code>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="workflow-connector">
+                    <svg viewBox="0 0 24 80" fill="none">
+                        <path d="M12 0v80" stroke="url(#connector-gradient)" stroke-width="2" stroke-dasharray="4 4"/>
+                        <defs>
+                            <linearGradient id="connector-gradient" x1="12" y1="0" x2="12" y2="80" gradientUnits="userSpaceOnUse">
+                                <stop stop-color="#6366f1"/>
+                                <stop offset="1" stop-color="#8b5cf6"/>
+                            </linearGradient>
+                        </defs>
+                    </svg>
+                </div>
+
+                <div class="workflow-step">
+                    <div class="step-number">2</div>
+                    <div class="step-content">
+                        <h3>Ask Claude for Help</h3>
+                        <p>Request code suggestions, explanations, or statistical guidance. Your question goes through automatic PHI scrubbing.</p>
+                    </div>
+                    <div class="step-visual">
+                        <div class="scrub-demo">
+                            <div class="before">
+                                <span class="label">Your Message</span>
+                                <code>"Help me analyze John Smith's (SSN: 123-45-6789) treatment outcomes"</code>
+                            </div>
+                            <div class="arrow">→</div>
+                            <div class="after">
+                                <span class="label">What Claude Sees</span>
+                                <code>"Help me analyze [REDACTED-NAME]'s (SSN: [REDACTED-SSN]) treatment outcomes"</code>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="workflow-connector">
+                    <svg viewBox="0 0 24 80" fill="none">
+                        <path d="M12 0v80" stroke="url(#connector-gradient)" stroke-width="2" stroke-dasharray="4 4"/>
+                    </svg>
+                </div>
+
+                <div class="workflow-step">
+                    <div class="step-number">3</div>
+                    <div class="step-content">
+                        <h3>Get Expert Code Assistance</h3>
+                        <p>Claude provides statistical guidance, code suggestions, and best practices - all typed directly into your editor.</p>
+                    </div>
+                    <div class="step-visual">
+                        <div class="code-snippet ai-response">
+                            <code># Suggested: Add confidence intervals<br>
+from scipy import stats<br>
+ci = stats.t.interval(0.95, len(df)-1)</code>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="pricing">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Pricing</span>
+                <h2>Start your <span class="gradient-text">free trial</span> today</h2>
+                <p>7 days free. No credit card required to start. Cancel anytime.</p>
+            </div>
+
+            <div class="pricing-toggle">
+                <span class="toggle-label" data-period="monthly">Monthly</span>
+                <button class="toggle-switch" id="pricing-toggle" aria-label="Toggle pricing period">
+                    <span class="toggle-slider"></span>
+                </button>
+                <span class="toggle-label" data-period="annual">Annual <span class="save-badge">Save 34%</span></span>
+            </div>
+
+            <div class="pricing-cards">
+                <div class="pricing-card">
+                    <div class="card-header">
+                        <h3>Professional</h3>
+                        <p>Everything you need for healthcare data analysis</p>
+                    </div>
+                    <div class="card-price">
+                        <span class="price monthly-price">$9.95</span>
+                        <span class="price annual-price" style="display: none;">$79</span>
+                        <span class="period monthly-period">/month</span>
+                        <span class="period annual-period" style="display: none;">/year</span>
+                    </div>
+                    <div class="annual-savings" style="display: none;">
+                        That's just $6.58/month - save $40.40/year!
+                    </div>
+                    <ul class="card-features">
+                        <li>
+                            <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                            Full Python IDE with autocomplete
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                            HIPAA-compliant Claude AI assistant
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                            Data import wizard (CSV, Excel, SQL)
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                            Statistical analysis tools
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                            Document generation (PPT, Word, PDF)
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                            GPU acceleration support
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                            Email & chat support
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                            Regular updates & new features
+                        </li>
+                    </ul>
+                    <a href="#" class="btn btn-primary btn-block" id="start-trial-btn">Start 7-Day Free Trial</a>
+                    <p class="card-note">No credit card required. Cancel anytime.</p>
+                </div>
+
+                <div class="pricing-card enterprise">
+                    <div class="enterprise-badge">Enterprise</div>
+                    <div class="card-header">
+                        <h3>Enterprise</h3>
+                        <p>For organizations needing custom deployment</p>
+                    </div>
+                    <div class="card-price">
+                        <span class="price">Custom</span>
+                        <span class="period">pricing</span>
+                    </div>
+                    <ul class="card-features">
+                        <li>
+                            <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                            Everything in Professional
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                            On-premise deployment option
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                            SSO & Active Directory integration
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                            Custom compliance reports
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                            Dedicated account manager
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                            Priority support & SLA
+                        </li>
+                        <li>
+                            <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                            Volume licensing
+                        </li>
+                    </ul>
+                    <a href="#" class="btn btn-outline btn-block" onclick="openChat()">Contact Sales</a>
+                </div>
+            </div>
+
+            <div class="pricing-faq">
+                <h3>Billing FAQ</h3>
+                <div class="faq-grid">
+                    <div class="faq-item">
+                        <h4>When does my trial end?</h4>
+                        <p>Your 7-day free trial begins when you create your account. You won't be charged until the trial ends and you choose to continue.</p>
+                    </div>
+                    <div class="faq-item">
+                        <h4>Can I cancel anytime?</h4>
+                        <p>Yes, you can cancel your subscription at any time. Cancellation takes effect at the beginning of your next billing cycle - you'll retain access until then.</p>
+                    </div>
+                    <div class="faq-item">
+                        <h4>What's your refund policy?</h4>
+                        <p>We do not offer refunds for partial billing periods. However, you can cancel anytime and won't be charged for the next period.</p>
+                    </div>
+                    <div class="faq-item">
+                        <h4>Can I switch between monthly and annual?</h4>
+                        <p>Yes! You can switch plans at any time. When upgrading to annual, you'll receive prorated credit for your current monthly subscription.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Testimonials</span>
+                <h2>Trusted by <span class="gradient-text">healthcare professionals</span></h2>
+                <p>See what biostatisticians and researchers are saying about Beowulf.</p>
+            </div>
+
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <div class="stars">★★★★★</div>
+                        <p>"Finally, an IDE that understands healthcare compliance. The HIPAA-compliant AI assistant has transformed how I work with clinical trial data. I can get code suggestions without ever worrying about data exposure."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">Dr</div>
+                        <div class="author-info">
+                            <strong>Dr. Sarah Chen</strong>
+                            <span>Senior Biostatistician, Stanford Medicine</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <div class="stars">★★★★★</div>
+                        <p>"We've been searching for a tool that combines modern Python capabilities with healthcare-grade security. Beowulf delivered exactly that. Our compliance team approved it in record time."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">MJ</div>
+                        <div class="author-info">
+                            <strong>Michael Johnson</strong>
+                            <span>Director of Analytics, Kaiser Permanente</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <div class="stars">★★★★★</div>
+                        <p>"The document generation feature alone is worth the subscription. I can go from analysis to board presentation in minutes. The AI suggestions for statistical methods have improved our research quality."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">ER</div>
+                        <div class="author-info">
+                            <strong>Dr. Emily Rodriguez</strong>
+                            <span>Clinical Research Lead, Mayo Clinic</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <div class="stars">★★★★★</div>
+                        <p>"As a freelance healthcare consultant, Beowulf lets me work with multiple hospital clients confidently. The automatic PHI scrubbing means I can use AI assistance without complex BAAs for every engagement."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">RK</div>
+                        <div class="author-info">
+                            <strong>Rachel Kim, MPH</strong>
+                            <span>Healthcare Analytics Consultant</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <div class="stars">★★★★★</div>
+                        <p>"Teaching biostatistics just got easier. My students can use AI to learn proper statistical methods without me worrying about them accidentally exposing real patient data in their practice datasets."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">JT</div>
+                        <div class="author-info">
+                            <strong>Prof. James Thompson</strong>
+                            <span>Biostatistics Dept., Johns Hopkins</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <div class="stars">★★★★★</div>
+                        <p>"The GPU acceleration features handle our genomics datasets beautifully. What used to take hours now takes minutes. And the variable explorer makes debugging complex data pipelines much easier."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">AL</div>
+                        <div class="author-info">
+                            <strong>Dr. Alex Liu</strong>
+                            <span>Computational Biologist, Broad Institute</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Ready to transform your healthcare analytics?</h2>
+                <p>Join thousands of biostatisticians and healthcare analysts using Beowulf to work smarter, faster, and more securely.</p>
+                <div class="cta-buttons">
+                    <a href="#pricing" class="btn btn-white btn-lg">Start Free Trial</a>
+                    <a href="#" class="btn btn-ghost-white btn-lg" onclick="openChat()">Talk to Sales</a>
+                </div>
+                <p class="cta-note">7-day free trial • No credit card required • Cancel anytime</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="/" class="footer-logo">
+                        <svg class="logo-icon" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect width="40" height="40" rx="8" fill="url(#footer-logo-gradient)"/>
+                            <path d="M12 28V12h8c2.2 0 4 .6 5.4 1.8 1.4 1.2 2.1 2.8 2.1 4.7 0 1.2-.3 2.2-.9 3.1-.6.9-1.4 1.6-2.4 2.1 1.2.4 2.2 1.1 2.9 2.1.7 1 1.1 2.2 1.1 3.5 0 2.1-.7 3.8-2.2 5-1.5 1.2-3.5 1.8-6 1.8H12zm4.5-9.5h3.8c1.1 0 2-.3 2.6-.8.6-.5.9-1.3.9-2.2 0-1-.3-1.7-.9-2.2-.6-.5-1.5-.8-2.6-.8h-3.8v6zm0 6v6.5h4.2c1.2 0 2.2-.3 2.8-.9.7-.6 1-1.4 1-2.4 0-1-.3-1.8-1-2.4-.6-.6-1.6-.9-2.8-.9h-4.2z" fill="white"/>
+                            <defs>
+                                <linearGradient id="footer-logo-gradient" x1="0" y1="0" x2="40" y2="40" gradientUnits="userSpaceOnUse">
+                                    <stop stop-color="#6366f1"/>
+                                    <stop offset="1" stop-color="#8b5cf6"/>
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                        <span>Beowulf</span>
+                    </a>
+                    <p>HIPAA-compliant data analytics for healthcare professionals.</p>
+                    <div class="compliance-badges">
+                        <span class="badge">HIPAA Compliant</span>
+                        <span class="badge">SOC 2</span>
+                    </div>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Product</h4>
+                    <ul>
+                        <li><a href="#features">Features</a></li>
+                        <li><a href="#pricing">Pricing</a></li>
+                        <li><a href="pages/docs.html">Documentation</a></li>
+                        <li><a href="#">Changelog</a></li>
+                        <li><a href="#">Roadmap</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="pages/docs.html">Getting Started</a></li>
+                        <li><a href="#">API Reference</a></li>
+                        <li><a href="#">Video Tutorials</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Community</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="pages/support.html">Contact</a></li>
+                        <li><a href="#">Security</a></li>
+                        <li><a href="#">Partners</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="pages/privacy.html">Privacy Policy</a></li>
+                        <li><a href="pages/terms.html">Terms of Service</a></li>
+                        <li><a href="pages/hipaa.html">HIPAA Compliance</a></li>
+                        <li><a href="#">BAA Request</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2025 Beowulf Biostats. All rights reserved.</p>
+                <div class="social-links">
+                    <a href="#" aria-label="Twitter">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.827 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z"/></svg>
+                    </a>
+                    <a href="#" aria-label="LinkedIn">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+                    </a>
+                    <a href="#" aria-label="GitHub">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- AI Chat Widget -->
+    <div id="chat-widget" class="chat-widget">
+        <button class="chat-toggle" onclick="toggleChat()" aria-label="Open chat support">
+            <svg class="chat-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/>
+            </svg>
+            <svg class="close-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display: none;">
+                <path d="M18 6L6 18M6 6l12 12"/>
+            </svg>
+        </button>
+        <div class="chat-window" id="chat-window">
+            <div class="chat-header">
+                <div class="chat-header-info">
+                    <div class="chat-avatar">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z"/></svg>
+                    </div>
+                    <div>
+                        <h4>Beowulf Support</h4>
+                        <span class="status">AI-powered assistance</span>
+                    </div>
+                </div>
+                <button class="chat-minimize" onclick="toggleChat()" aria-label="Minimize chat">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6L6 18M6 6l12 12"/></svg>
+                </button>
+            </div>
+            <div class="chat-messages" id="chat-messages">
+                <div class="message bot">
+                    <div class="message-content">
+                        <p>Hi! I'm the Beowulf support assistant. I can help you with:</p>
+                        <ul>
+                            <li>Product questions & features</li>
+                            <li>Pricing & billing</li>
+                            <li>Technical support</li>
+                            <li>HIPAA compliance info</li>
+                        </ul>
+                        <p>How can I assist you today?</p>
+                    </div>
+                </div>
+            </div>
+            <div class="chat-input-area">
+                <div class="quick-replies">
+                    <button onclick="sendQuickReply('Tell me about pricing')">Pricing</button>
+                    <button onclick="sendQuickReply('How does HIPAA compliance work?')">HIPAA</button>
+                    <button onclick="sendQuickReply('I need technical help')">Tech Support</button>
+                </div>
+                <div class="chat-input-wrapper">
+                    <input type="text" id="chat-input" placeholder="Type your message..." onkeypress="handleChatKeypress(event)">
+                    <button onclick="sendChatMessage()" aria-label="Send message">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

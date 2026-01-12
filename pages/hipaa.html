@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HIPAA Compliance - Beowulf IDE</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/style.css">
+    <style>
+        .hipaa-page {
+            padding: 8rem 0 4rem;
+        }
+        .hipaa-header {
+            text-align: center;
+            max-width: 800px;
+            margin: 0 auto 4rem;
+        }
+        .hipaa-header h1 {
+            margin-bottom: 1rem;
+        }
+        .hipaa-header p {
+            font-size: 1.125rem;
+            color: var(--gray-600);
+        }
+        .compliance-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.5rem 1rem;
+            background: linear-gradient(135deg, rgba(16, 185, 129, 0.1), rgba(16, 185, 129, 0.05));
+            border: 1px solid rgba(16, 185, 129, 0.2);
+            border-radius: var(--radius-full);
+            font-size: 0.875rem;
+            font-weight: 500;
+            color: var(--success-600);
+            margin-bottom: 1.5rem;
+        }
+        .hipaa-content {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        .hipaa-content h2 {
+            font-size: 1.75rem;
+            margin: 3rem 0 1rem;
+            padding-top: 1rem;
+            border-top: 1px solid var(--gray-200);
+        }
+        .hipaa-content h2:first-of-type {
+            margin-top: 0;
+            padding-top: 0;
+            border-top: none;
+        }
+        .hipaa-content h3 {
+            font-size: 1.25rem;
+            margin: 2rem 0 0.75rem;
+        }
+        .hipaa-content p {
+            margin-bottom: 1rem;
+            line-height: 1.7;
+        }
+        .hipaa-content ul {
+            margin: 1rem 0 1rem 1.5rem;
+            list-style: disc;
+        }
+        .hipaa-content li {
+            margin-bottom: 0.5rem;
+        }
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 1.5rem;
+            margin: 2rem 0;
+        }
+        .feature-box {
+            padding: 1.5rem;
+            background: var(--gray-50);
+            border-radius: var(--radius-lg);
+            border: 1px solid var(--gray-200);
+        }
+        .feature-box h4 {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            margin-bottom: 0.75rem;
+            color: var(--gray-900);
+        }
+        .feature-box p {
+            font-size: 0.9375rem;
+            color: var(--gray-600);
+            margin: 0;
+        }
+        .phi-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 1.5rem 0;
+        }
+        .phi-table th, .phi-table td {
+            padding: 0.75rem 1rem;
+            text-align: left;
+            border-bottom: 1px solid var(--gray-200);
+        }
+        .phi-table th {
+            background: var(--gray-50);
+            font-weight: 600;
+        }
+        .phi-table tr:hover td {
+            background: var(--gray-50);
+        }
+        .alert-box {
+            padding: 1.5rem;
+            border-radius: var(--radius-md);
+            margin: 1.5rem 0;
+        }
+        .alert-success {
+            background: #d1fae5;
+            border-left: 4px solid var(--success-500);
+        }
+        .alert-info {
+            background: var(--primary-50);
+            border-left: 4px solid var(--primary-500);
+        }
+        .alert-box strong {
+            display: block;
+            margin-bottom: 0.5rem;
+        }
+        .cta-box {
+            text-align: center;
+            padding: 3rem;
+            background: linear-gradient(135deg, var(--gray-900), #1a1a2e);
+            border-radius: var(--radius-xl);
+            margin-top: 3rem;
+        }
+        .cta-box h3 {
+            color: white;
+            margin-bottom: 1rem;
+        }
+        .cta-box p {
+            color: var(--gray-400);
+            margin-bottom: 1.5rem;
+        }
+        @media (max-width: 768px) {
+            .feature-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="../index.html" class="nav-logo">
+                <svg class="logo-icon" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <rect width="40" height="40" rx="8" fill="url(#logo-gradient)"/>
+                    <path d="M12 28V12h8c2.2 0 4 .6 5.4 1.8 1.4 1.2 2.1 2.8 2.1 4.7 0 1.2-.3 2.2-.9 3.1-.6.9-1.4 1.6-2.4 2.1 1.2.4 2.2 1.1 2.9 2.1.7 1 1.1 2.2 1.1 3.5 0 2.1-.7 3.8-2.2 5-1.5 1.2-3.5 1.8-6 1.8H12zm4.5-9.5h3.8c1.1 0 2-.3 2.6-.8.6-.5.9-1.3.9-2.2 0-1-.3-1.7-.9-2.2-.6-.5-1.5-.8-2.6-.8h-3.8v6zm0 6v6.5h4.2c1.2 0 2.2-.3 2.8-.9.7-.6 1-1.4 1-2.4 0-1-.3-1.8-1-2.4-.6-.6-1.6-.9-2.8-.9h-4.2z" fill="white"/>
+                    <defs>
+                        <linearGradient id="logo-gradient" x1="0" y1="0" x2="40" y2="40" gradientUnits="userSpaceOnUse">
+                            <stop stop-color="#6366f1"/>
+                            <stop offset="1" stop-color="#8b5cf6"/>
+                        </linearGradient>
+                    </defs>
+                </svg>
+                <span>Beowulf</span>
+            </a>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="hipaa-page">
+            <div class="hipaa-header">
+                <div class="compliance-badge">
+                    <span>🔒</span>
+                    <span>HIPAA Compliant</span>
+                </div>
+                <h1>HIPAA Compliance at Beowulf</h1>
+                <p>Beowulf IDE is designed from the ground up to support healthcare organizations in maintaining HIPAA compliance while leveraging the power of AI-assisted data analytics.</p>
+            </div>
+
+            <div class="hipaa-content">
+                <h2>Our Approach to Healthcare Data Privacy</h2>
+                <p>Unlike traditional cloud-based AI tools that process your data on remote servers, Beowulf takes a fundamentally different approach: <strong>your Protected Health Information (PHI) never leaves your local machine</strong>.</p>
+
+                <div class="feature-grid">
+                    <div class="feature-box">
+                        <h4>🛡️ Local Data Processing</h4>
+                        <p>All data analysis happens on your computer. Your datasets, patient records, and research data stay where they belong - under your control.</p>
+                    </div>
+                    <div class="feature-box">
+                        <h4>🔍 Automatic PHI Scrubbing</h4>
+                        <p>Before any message is sent to Claude AI, our system automatically detects and redacts all 18 HIPAA identifier categories.</p>
+                    </div>
+                    <div class="feature-box">
+                        <h4>📋 Audit Logging</h4>
+                        <p>Comprehensive logs track every AI interaction, what information was scrubbed, and when - supporting your compliance audits.</p>
+                    </div>
+                    <div class="feature-box">
+                        <h4>🔐 Encryption</h4>
+                        <p>All communications use TLS 1.3 encryption. Local credentials are stored using OS-level secure credential storage.</p>
+                    </div>
+                </div>
+
+                <h2>PHI Detection & Scrubbing</h2>
+                <p>Our automated PHI scrubbing system detects and redacts the following HIPAA identifiers before any data leaves your machine:</p>
+
+                <table class="phi-table">
+                    <thead>
+                        <tr>
+                            <th>Identifier Type</th>
+                            <th>Examples Detected</th>
+                            <th>Redaction Format</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Names</td>
+                            <td>Patient names, provider names</td>
+                            <td>[REDACTED-NAME]</td>
+                        </tr>
+                        <tr>
+                            <td>Social Security Numbers</td>
+                            <td>123-45-6789, 123456789</td>
+                            <td>[REDACTED-SSN]</td>
+                        </tr>
+                        <tr>
+                            <td>Phone Numbers</td>
+                            <td>(555) 123-4567, 555.123.4567</td>
+                            <td>[REDACTED-PHONE]</td>
+                        </tr>
+                        <tr>
+                            <td>Email Addresses</td>
+                            <td>patient@example.com</td>
+                            <td>[REDACTED-EMAIL]</td>
+                        </tr>
+                        <tr>
+                            <td>Dates</td>
+                            <td>Birth dates, admission dates</td>
+                            <td>[REDACTED-DATE]</td>
+                        </tr>
+                        <tr>
+                            <td>Medical Record Numbers</td>
+                            <td>MRN: 12345, Patient ID</td>
+                            <td>[REDACTED-MEDICAL_RECORD]</td>
+                        </tr>
+                        <tr>
+                            <td>IP Addresses</td>
+                            <td>192.168.1.1</td>
+                            <td>[REDACTED-IP_ADDRESS]</td>
+                        </tr>
+                        <tr>
+                            <td>Account Numbers</td>
+                            <td>Insurance IDs, billing accounts</td>
+                            <td>[REDACTED-ACCOUNT_NUMBER]</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <div class="alert-success">
+                    <strong>How It Works in Practice</strong>
+                    When you ask Claude "Help me analyze outcomes for patient John Smith (MRN: 12345)", the AI only sees "Help me analyze outcomes for patient [REDACTED-NAME] (MRN: [REDACTED-MEDICAL_RECORD])". Your question is answered, but no PHI is exposed.
+                </div>
+
+                <h2>What Information Does Leave Your Machine?</h2>
+                <p>For AI assistance to work, some information must be transmitted. Here's exactly what Claude can see:</p>
+
+                <ul>
+                    <li><strong>Your code:</strong> Python code you write or ask about</li>
+                    <li><strong>Column names:</strong> Names of columns in your datasets (but not the data)</li>
+                    <li><strong>Data types:</strong> Whether columns are numeric, text, dates, etc.</li>
+                    <li><strong>Aggregate statistics:</strong> Row counts, column counts, value ranges</li>
+                    <li><strong>Error messages:</strong> If you ask for help debugging</li>
+                    <li><strong>Your questions:</strong> After PHI scrubbing</li>
+                </ul>
+
+                <h3>What Claude NEVER Sees</h3>
+                <ul>
+                    <li>Individual patient records or data values</li>
+                    <li>Names, SSNs, or other identifiers</li>
+                    <li>The actual contents of your data files</li>
+                    <li>Protected Health Information of any kind</li>
+                </ul>
+
+                <h2>Audit Logging</h2>
+                <p>Beowulf maintains detailed audit logs to support your HIPAA compliance requirements:</p>
+
+                <ul>
+                    <li><strong>Timestamp:</strong> When each AI interaction occurred</li>
+                    <li><strong>Context:</strong> What type of assistance was requested</li>
+                    <li><strong>PHI Detection:</strong> Whether PHI was detected</li>
+                    <li><strong>Redaction Count:</strong> How many items were redacted</li>
+                    <li><strong>Warnings:</strong> Any compliance warnings generated</li>
+                </ul>
+
+                <p>Audit logs are stored locally and retained for 6 years per HIPAA requirements. You can export them for compliance audits via Settings > HIPAA > Export Audit Log.</p>
+
+                <h2>Business Associate Agreements (BAA)</h2>
+                <p>For enterprise customers, we offer Business Associate Agreements that formally establish our commitment to protecting PHI in accordance with HIPAA requirements.</p>
+
+                <div class="alert-info">
+                    <strong>Note on BAAs</strong>
+                    Because Beowulf's architecture ensures PHI never leaves your machine, a BAA may not be required for standard use. However, we're happy to provide one for organizations that require it as part of their compliance program.
+                </div>
+
+                <h2>Security Certifications</h2>
+                <p>Our infrastructure and processes are independently audited:</p>
+                <ul>
+                    <li><strong>SOC 2 Type II:</strong> Annual audit of security controls</li>
+                    <li><strong>Penetration Testing:</strong> Quarterly security assessments</li>
+                    <li><strong>Encryption:</strong> TLS 1.3 in transit, AES-256 at rest</li>
+                </ul>
+
+                <h2>Your Responsibilities</h2>
+                <p>While Beowulf provides tools to support HIPAA compliance, covered entities and business associates remain responsible for:</p>
+                <ul>
+                    <li>Implementing appropriate administrative, physical, and technical safeguards</li>
+                    <li>Training workforce members on HIPAA requirements</li>
+                    <li>Maintaining required policies and procedures</li>
+                    <li>Conducting regular risk assessments</li>
+                    <li>Reporting breaches as required</li>
+                </ul>
+
+                <div class="cta-box">
+                    <h3>Questions About HIPAA Compliance?</h3>
+                    <p>Our team is happy to discuss your organization's specific compliance requirements.</p>
+                    <a href="mailto:compliance@beowulfbiostats.com" class="btn btn-white">Contact Compliance Team</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2025 Beowulf Biostats. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
